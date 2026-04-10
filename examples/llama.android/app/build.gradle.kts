@@ -53,7 +53,7 @@ dependencies {
     implementation(libs.bundles.androidx)
     implementation(libs.material)
 
-    implementation(project(":lib"))
+    implementation(libs.aichat)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)

@@ -19,6 +19,7 @@ espresso-core = "3.7.0"
 androidx-junit = "1.3.0"
 junit = "4.13.2"
 
+ai-chat = "0.1.0"
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
@@ -42,6 +43,9 @@ material = { group = "com.google.android.material", name = "material", version.r
 androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espresso-core" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "androidx-junit" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+
+#core library
+aichat = { group = "com.arm", name = "ai-chat", version.ref = "ai-chat"}
 
 [bundles]
 androidx = [
